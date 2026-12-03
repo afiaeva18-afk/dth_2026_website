@@ -261,3 +261,11 @@ a:hover {
 img {
   border-radius: 12px;
 }
+/* Readable banner title */
+#bannerShadow h1 {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+  color: #ffffff !important;
+  text-shadow: 0 2px 8px #000000 !important;
+  padding: 10px 28px !important;
+  border-radius: 12px !important;
+} 
