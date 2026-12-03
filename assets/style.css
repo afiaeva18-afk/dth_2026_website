@@ -229,3 +229,35 @@ main img {
 }
 
 #page_two h2 { color: var(--blue); }
+
+
+/* My design */
+body {
+  background-color: #fbf7f0;
+  color: #2b2b2b;
+  border-top: 10px solid #e07a5f;
+}
+p {
+  font-weight: 400;
+  color: #2b2b2b;
+}
+h1, h2, h3 {
+  color: #1f5f5b;
+}
+h2 {
+  border-left: 6px solid #e07a5f;
+  padding-left: 12px;
+}
+a {
+  color: #1f5f5b;
+  font-weight: bold;
+}
+a:hover {
+  color: #e07a5f;
+}
+img {
+  border-radius: 12px;
+}
+li::marker {
+  color: #e07a5f;
+}
