@@ -269,3 +269,30 @@ img {
   padding: 10px 28px !important;
   border-radius: 12px !important;
 } 
+
+/* Glowing icons */
+@keyframes glow {
+  0%, 100% { filter: drop-shadow(0 0 4px #7fd1ca); }
+  50% { filter: drop-shadow(0 0 14px #e07a5f); }
+}
+
+h2::before {
+  content: "✨";
+  display: inline-block;
+  margin-right: 10px;
+  animation: glow 2.5s ease-in-out infinite;
+}
+
+#bannerShadow h1::before {
+  content: "💡 ";
+  display: inline-block;
+  animation: glow 2.5s ease-in-out infinite;
+}
+
+a {
+  filter: drop-shadow(0 0 6px rgba(127, 209, 202, 0.6));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  h2::before, #bannerShadow h1::before { animation: none; }
+}
