@@ -5,10 +5,15 @@ A user sees an ad on social media that appears to be an article or interview wit
 
 ## Who and What is Involved?
 **Victims:** The general public in Denmark wishing to save or invest.
+
 **Criminals:** Organised groups that post the ads to solicit the money.
+
 **Impersonated people and institutions:** Examples include using the name and likeness of Nationalbanken to gain the victim's trust.
+
 **Platforms:** Facebook and TikTok.
+
 **Technology:** Artificial intelligence to create false images and videos, fake websites and use of cryptocurrency to transfer the money.
+
 **Defenders:** Banks, Finans Danmark, the police and Forbrugerrådet Tænk’s app Mit Digitale Selvforsvar.
 
 Criminals use AI to create false representations to gain the public’s trust. Ads are then posted on various platforms where members of the public see them and send money to the criminals. The money is then transferred using cryptocurrency, making it virtually impossible to trace.
@@ -16,4 +21,4 @@ Criminals use AI to create false representations to gain the public’s trust. A
 ## Sources
  https://www.nationalbanken.dk/da/om-os/falske-annoncer-i-omloeb
 
- https://via.ritzau.dk/pressemeddelelse/15176607/investeringssvindlere-laenser-danskerne-for-89-millioner-kroner-pa-seks-maneder
+ https://via.ritzau.dk/pressemeddelelse/15176607/investeringssvindlere-laenser-danskerne-for-89-millioner-kroner-pa-seks-maneder 
